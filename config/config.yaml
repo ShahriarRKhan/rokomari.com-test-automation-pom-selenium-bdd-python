@@ -1,0 +1,11 @@
+base_url: https://www.rokomari.com
+browser: chrome
+headless: false
+wait_timeout: 15
+page_load_timeout: 45
+screenshot_on_failure: true
+environment: production-readonly
+test_product_url: https://www.rokomari.com/electronics/567432/motorola-moto-a300-2026-feature-phone
+test_product_name: Motorola Moto A300 (2026) Feature Phone
+search_keyword: python
+nonexistent_keyword: zzzz-no-such-rokomari-product
